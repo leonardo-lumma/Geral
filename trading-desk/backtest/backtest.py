@@ -8,6 +8,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "lab"))
 from comum import *
 import risk_wall as rw
+sys.path.insert(0, str(RAIZ / "backtest"))
+import carteira
 
 ABERTO = RAIZ / "reports/hidden_opened.csv"
 
@@ -71,6 +73,8 @@ fmt = lambda m: f"n={m['n']} lucro={m['lucro']:+.2%} PF={m['pf']:.2f} queda={m['
 
 
 def pesquisa(est):
+    if getattr(est, "TIPO", "") == "carteira":  # trilha 2
+        exigir_etapa(est, "nota"); return carteira.pesquisa(est)
     exigir_etapa(est, "gemeos")
     dados = store.pesquisa(); ini = pd.Timestamp(store.CFG["historico_inicio"], tz="UTC")
     cortes = pd.date_range(ini, store.CORTE, periods=4).floor("h")
@@ -91,6 +95,7 @@ def final(est):
     novo = not ABERTO.exists()
     with ABERTO.open("a") as f: f.write(("utc,id,hash\n" if novo else "") + f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M},{est.ID},{est.HASH}\n")
     dados = store.completo_exame_final("EXAME-FINAL"); fim = max(d.index[-1] for d in dados.values()) + H
+    if getattr(est, "TIPO", "") == "carteira": return carteira.final(est, dados)
     ini = pd.Timestamp(store.CFG["historico_inicio"], tz="UTC")
     o = medir(*simular(est, dados, store.CORTE, fim)[:3]); a = medir(*simular(est, dados, store.CORTE, fim, atraso=1)[:3])
     n_pesq = len(simular(est, dados, ini, store.CORTE)[0]); falhas = []

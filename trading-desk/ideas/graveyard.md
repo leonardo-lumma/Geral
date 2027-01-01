@@ -37,3 +37,9 @@ Nada daqui volta com outro nome. Leia antes de propor qualquer coisa.
 - Gatilho: {'janela_h': 672, 'hold_h': 72, 'stop': 0.08}
 - Morreu em: 2027-01-01, etapa **guardanapo**
 - Evidencia: 9/20 subiram; mediana liquida -1.01% contra -3.23% em 20 momentos comuns; 1110 eventos no total
+
+## tendencia_lenta
+- Comportamento: tendencia_lenta. Investidores demoram a reagir e depois seguem uns aos outros; fundos de tendencia compram e vendem aos poucos. Por isso altas e quedas longas tendem a durar.
+- Gatilho: {'momento_dias': 84, 'vol_dias': 30, 'vol_alvo': 0.4}
+- Morreu em: 2027-01-01, etapa **backtest_pesquisa**
+- Evidencia: queda maior que metade da do bitcoin. Periodo 2017-11-10 a 2025-06-30 | ESTRATEGIA: lucro +650.4% (+30.2% a.a.), Sharpe 1.04, queda maxima 43.5%; 402 ordens, custo somado 15.0%, exposicao media 36% | SEGURAR BTC: lucro +1411.2% (+42.7% a.a.), Sharpe 0.86, queda maxima 83.2% | info, segurar BTC+ETH meio a meio: lucro +1045.1% (+37.6% a.a.), Sharpe 0.81, queda maxima 88.7% | info, 1 dia de atraso: lucro +824.3% (+33.8% a.a.), Sharpe 1.11, queda maxima 45.5% | info, mesma exposicao media sem regra: lucro +366.5% (+22.3% a.a.), Sharpe 0.92, queda maxima 43.4% | aviso: passaria da queda de 5% que cria o STOP.flag no muro de risco atual | info, 2017: estrategia +35%, BTC +93% | info, 2018: estrategia -14%, BTC -73% | info, 2019: estrategia +73%, BTC +94% | info, 2020: estrategia +58%, BTC +302% | info, 2021: estrategia +56%, BTC +60% | info, 2022: estrategia -24%, BTC -64% | info, 2023: estrategia +30%, BTC +156% | info, 2024: estrategia +56%, BTC +121% | info, 2025: estrategia -1%, BTC +15%

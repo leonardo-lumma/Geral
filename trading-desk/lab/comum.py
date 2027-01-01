@@ -19,7 +19,9 @@ def carregar(id_):
     spec.loader.exec_module(m)
     assert len(m.AJUSTES) <= 3, "no maximo 3 ajustes"
     m.ID, m.HASH = id_, hashlib.sha256(p.read_bytes()).hexdigest()[:12]
-    m.HOLD, m.STOP = m.AJUSTES["hold_h"], m.AJUSTES["stop"]
+    if getattr(m, "TIPO", "") == "carteira":  # trilha 2: custo, faixa e criterios travam junto com a regra
+        m.HASH = hashlib.sha256(p.read_bytes() + (RAIZ / "backtest/carteira.py").read_bytes() + (RAIZ / "config.json").read_bytes()).hexdigest()[:12]
+    m.HOLD, m.STOP = m.AJUSTES.get("hold_h"), m.AJUSTES.get("stop")  # a trilha 2 nao usa
     return m
 
 

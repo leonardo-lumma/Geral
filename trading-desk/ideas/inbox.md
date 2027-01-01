@@ -22,3 +22,14 @@ Escrito antes de qualquer resultado.
 - **Prova de que está errada:** comprar 24h depois, ou simplesmente comprar BTC no mesmo momento, rende igual ou mais.
 - **Notas** (causa/tempo/histórico/espaço): líder 2/3/2/3 = 10, red team 2/3/2/3 = 10. A nota do líder foi registrada depois de ver a do red team; nas próximas noites, antes.
 - **Destino:** cemitério, no guardanapo (9 de 20 subiram).
+
+## 2027-01-01: tendencia_lenta (trilha 2, família: tendência lenta)
+Escrito antes de qualquer resultado. Exceção autorizada pelo dono: é parente de `rompimento_28d`, que está no cemitério.
+- **Regra:** no fechamento de cada dia (UTC), para BTC e ETH: comprado se o preço está acima do de 84 dias atrás; senão, em dólar. Até metade da conta em cada; a fatia diminui quando a volatilidade de 30 dias passa de 40% ao ano. Execução na abertura do dia seguinte.
+- **Quem age e por quê:** reação lenta, imitação e fundos de tendência comprando aos poucos.
+- **Critérios (pesquisa e oculto):** lucro após custos; Sharpe maior que o de segurar BTC; queda máxima de no máximo metade da do BTC.
+- **Prova de que está errada:** falhar em qualquer um dos três.
+- **Ressalvas já conhecidas:** os estudos publicados usam em parte estes mesmos anos, então passar na pesquisa prova pouco. E já se sabe que o bitcoin está hoje bem abaixo de 2025, o que ajuda qualquer regra que saia do mercado: no período oculto, o critério que pesa é o do lucro.
+- **Nota do líder** (causa/tempo/histórico/espaço), registrada antes da do red team: 2/3/2/3 = 10.
+- **Red team:** 2/3/1/3 = 9 (só 3 ou 4 ciclos independentes). Vale 9: segue.
+- **Destino:** cemitério. Passou em lucro e Sharpe; falhou na queda máxima (43,5% contra limite de 41,6%). Período oculto não aberto.

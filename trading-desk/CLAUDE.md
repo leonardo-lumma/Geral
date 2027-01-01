@@ -5,6 +5,7 @@ Só dinheiro fictício. Não existe, e não deve ser criado, código de ordem re
 ## Regras
 1. Sem motivo para o comportamento se repetir, não há teste. Toda morte tem causa escrita em `ideas/graveyard.md`.
 2. Ordem obrigatória: nota (líder + red team às cegas, vale a menor, mínimo 9/12) → `lab/guardanapo.py` → `lab/gemeos.py` → `backtest/backtest.py <id>` → `backtest/backtest.py <id> --final` (uma vez só) → aprovação do dono → papel.
+   **Trilha 2** (`TIPO = "carteira"`, poucas decisões e posição por semanas; autorizada pelo dono em 2027-01-01): nota → `backtest/backtest.py <id>` → `--final` → aprovação. Sem guardanapo nem gêmeos. Critérios em `backtest/carteira.py`: lucro após custos, Sharpe maior que segurar BTC, queda de no máximo metade da do BTC. O histórico diário vem de `data/pull_diario.py`. O robô em papel ainda não opera esta trilha.
 3. Regras travam no primeiro teste. Falhou, enterra. Não reajuste, não renomeie, não mude os critérios dos testes para salvar uma ideia.
 4. Só o dono aprova: `aprovado=sim` em `reports/winners.csv` só quando ele disser isso em conversa, citando a ideia.
 5. Nunca altere `risk/`, apague `STOP.flag`, leia `.env` ou abra `data/hidden/`. Se a trava bloquear, não contorne.
