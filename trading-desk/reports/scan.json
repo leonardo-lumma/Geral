@@ -1,0 +1,10 @@
+{
+ "gerado_utc": "2027-01-01 20:35:35.872621536+00:00",
+ "fatos": [],
+ "proximas_24h": [],
+ "ausente": [
+  "liquidacoes: sem total publico confiavel; usamos queda >=4% em 1h com volume >=3x a media de 7 dias",
+  "EOSUSDT: dado com mais de 10 min, pulada",
+  "calendario: nenhum evento aprovado nas proximas 24h"
+ ]
+}

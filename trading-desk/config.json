@@ -1,0 +1,11 @@
+{
+  "saldo_ficticio_usd": 10000,
+  "fuso": "America/Sao_Paulo",
+  "historico_inicio": "2021-02-01",
+  "corte_oculto": "2025-07-01",
+  "historico_fim": "2027-01-01",
+  "n_moedas": 20,
+  "taxa_por_lado": 0.001,
+  "slippage_normal": {"BTCUSDT": 0.0002, "ETHUSDT": 0.0002, "default": 0.0005},
+  "multiplicador_slippage": 3
+}
