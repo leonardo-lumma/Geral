@@ -19,7 +19,7 @@ Só dinheiro fictício. Não existe, e não deve ser criado, código de ordem re
 - Turno da noite: `rotinas/noite.md`. Agentes: `trading-researcher` e `trading-redteam`
 
 ## Comandos (dentro de `trading-desk/`)
-`python3 data/pull.py` baixa o histórico (cerca de 1 min; não fica no git) · `python3 data/scan.py` · `python3 -m pytest -q tests` · `python3 engine/paper_engine.py --once|--loop`
+`python3 data/pull.py` baixa o histórico (cerca de 1 min; não fica no git) · `python3 data/scan.py` · `python3 data/carry.py` alerta de carry (só mede; custo, garantia e margem são suposições no topo do arquivo) · `python3 -m pytest -q tests` · `python3 engine/paper_engine.py --once|--loop`
 
 ## Escolhas que diferem das páginas originais
 - Só compra à vista na Binance. Sem venda a descoberto.

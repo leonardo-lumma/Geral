@@ -1,0 +1,8 @@
+utc,onde,medido_em,dias,bruto,liquido_aa,parado_aa,alerta
+2027-01-01 21:02,B3 BITF27,pregao 2026-12-30,30,0.01075,7.26,13.65,nao
+2027-01-01 21:02,Deribit BTC 24SEP27,2027-01-01 21:02 UTC,265,0.03035,2.9,4.32,nao
+2027-01-01 21:02,Deribit BTC 25JUN27,2027-01-01 21:02 UTC,174,0.0202,2.77,4.32,nao
+2027-01-01 21:02,Deribit BTC 26MAR27,2027-01-01 21:02 UTC,83,0.00989,2.33,4.32,nao
+2027-01-01 21:02,Deribit BTC 26FEB27,2027-01-01 21:02 UTC,55,0.00594,1.5,4.32,nao
+2027-01-01 21:02,OKX BTC perpetuo,menor entre 7 e 30 dias,90,0.00586,0.89,4.32,nao
+2027-01-01 21:02,OKX ETH perpetuo,menor entre 7 e 30 dias,90,0.00416,0.36,4.32,nao
