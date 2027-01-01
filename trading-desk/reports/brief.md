@@ -6,5 +6,4 @@
 - **Rompimento de 28 dias** (comprar quando o preço passa a máxima de 28 dias): nota 10/12, mas só 9 de 20 subiram (mínimo 12) e a mediana foi -1,01% já com custos. Foi melhor que momentos comuns (-3,23%), mas ainda perde dinheiro.
 - Os 25% ocultos do histórico continuam fechados.
 
-**Decisão para você**
-1. Corrigir o teste dos gêmeos? Em ideias que seguram mais de 24h, ele descarta todas as comparações "24h depois" e reprova qualquer uma. Não afetou nenhum resultado até agora. Correção proposta: ignorar só o próprio evento original ao procurar sobreposição; nenhum limite de aprovação muda. Até lá, só serão pesquisadas ideias de até 24h.
+**Decidido pelo dono em 1º de janeiro:** corrigir o teste dos gêmeos para ignorar só o próprio evento original. Feito; nenhum limite de aprovação mudou.

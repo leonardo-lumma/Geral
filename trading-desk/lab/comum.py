@@ -77,6 +77,12 @@ def checar_sem_futuro(est, dados, n=40):
                 raise SystemExit(f"{est.ID}: usa dado do futuro em {s} {df.index[i]}")
 
 
+def sobrepoe(sinais_moeda, falsa, original, hold):
+    """A data falsa cai em cima de OUTRO evento real? O proprio evento original nao conta."""
+    outros = sinais_moeda[sinais_moeda != original]
+    return bool((np.abs(outros - falsa) < hold).any())
+
+
 def eventos(est, dados):
     """Lista ordenada (hora_do_sinal, moeda). Por moeda, ignora repeticao dentro do hold."""
     out = []

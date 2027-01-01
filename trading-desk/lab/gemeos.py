@@ -16,7 +16,7 @@ def rodar(id_):
         R, F = [], []
         for t, s, v in real:
             f = t + desl
-            if desl and (np.abs(brutos[s] - f) < hs).any(): continue  # data falsa em cima de evento real
+            if desl and sobrepoe(brutos[s], f, t, hs): continue  # data falsa em cima de evento real
             x = op(s, f, a)
             if x is not None: R.append(v); F.append(x)
         return nome, np.mean(R) if R else np.nan, np.mean(F) if F else np.nan, len(R)
