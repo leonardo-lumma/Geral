@@ -49,3 +49,9 @@ Nada daqui volta com outro nome. Leia antes de propor qualquer coisa.
 - Gatilho: {'queda': 0.005, 'hold_h': 4, 'stop': 0.03}
 - Morreu em: 2027-01-01, etapa **nota**
 - Evidencia: lider 9, red team 7, vale 7/12. A arbitragem iguala ao dolar das 9h, nao ao das 18h; a queda pode ser noticia real. So 69 sinais em 4 anos e meio (minimo 120 operacoes). Nunca testada com dados.
+
+## media_reforcada
+- Comportamento: tendencia_medias. Mesma causa da tendencia lenta: altas longas continuam porque compradores chegam aos poucos.
+- Gatilho: {'ema_curta': 8, 'ema_longa': 21, 'sma_48h': 50}
+- Morreu em: 2027-01-01, etapa **nota**
+- Evidencia: lider 10, red team 8, vale 8/12. Melhor de 41 (selecao); poucos ciclos independentes; parente das ideias de tendencia enterradas. Reproducao do teste publicado: +113% contra +126,5%, 335 operacoes contra 328. Nunca testada com dados.

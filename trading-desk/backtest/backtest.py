@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "lab"))
 from comum import *
 import risk_wall as rw
 sys.path.insert(0, str(RAIZ / "backtest"))
-import carteira
+import carteira, posicoes
 
 ABERTO = RAIZ / "reports/hidden_opened.csv"
 
@@ -75,6 +75,7 @@ fmt = lambda m: f"n={m['n']} lucro={m['lucro']:+.2%} PF={m['pf']:.2f} queda={m['
 def pesquisa(est):
     if getattr(est, "TIPO", "") == "carteira":  # trilha 2
         exigir_etapa(est, "nota"); return carteira.pesquisa(est)
+    if getattr(est, "TIPO", "") == "posicoes": exigir_etapa(est, "nota"); return posicoes.pesquisa(est)
     exigir_etapa(est, "gemeos")
     dados = store.pesquisa(); ini = pd.Timestamp(store.CFG["historico_inicio"], tz="UTC")
     cortes = pd.date_range(ini, store.CORTE, periods=4).floor("h")
@@ -111,6 +112,7 @@ def final(est):
 
 if __name__ == "__main__":
     est = carregar(sys.argv[1]); exigir_regra_travada(est)
+    if getattr(est, "TIPO", "") == "posicoes" and "--final" in sys.argv: raise SystemExit("Recusado: exame final ainda nao escrito para este tipo.")
     if getattr(est, "MERCADO", ""): raise SystemExit("Recusado: o backtest ainda nao sabe simular o mercado em reais.")
     fin = "--final" in sys.argv
     etapa = "backtest_final" if fin else "backtest_pesquisa"

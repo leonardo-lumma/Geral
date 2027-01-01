@@ -46,3 +46,11 @@ Escrito antes de qualquer resultado.
 - **Prova de que está errada:** a queda da madrugada era notícia de verdade (real se valorizando no mundo) e o preço não volta.
 - **Nota do líder** (causa/tempo/histórico/espaço), antes da do red team: 2/3/3/1 = 9.
 - **Red team:** 1/3/2/1 = 7. **Destino:** cemitério, na nota. Nunca testada com dados de retorno.
+
+## 2027-01-01: media_reforcada (trilha 2, família: tendência por médias)
+Pedido do dono: testar a melhor das 41 estratégias gratuitas de um teste publicado. Parente das ideias de tendência do cemitério.
+- **Regra:** a da ReinforcedAverageStrategy, sem mudar nenhum número. Até 5 moedas, 20% da conta em cada.
+- **Critérios:** os três da trilha 2, de fev/2021 a jun/2025, nas nossas 20 moedas (escolhidas pelo que se sabia em jan/2021).
+- **Suspeitas antes do resultado:** foi a melhor de 41 (pode ser sorte); o teste publicado só cobre uma alta (jun/2023 a mai/2025) e usa moedas que já se sabia que tinham dado certo; o autor escreve no código que ela "não funciona tão bem".
+- **Nota do líder**, antes da do red team: 2/3/2/3 = 10.
+- **Red team:** 2/3/1/2 = 8. **Destino:** cemitério, na nota. Testada mesmo assim como diagnóstico, a pedido do dono: falharia nos três critérios (detalhes em `reports/brief.md`).
