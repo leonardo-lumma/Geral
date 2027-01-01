@@ -5,10 +5,10 @@ from comum import *
 def rodar(id_):
     est = carregar(id_); exigir_regra_travada(est)
     exigir_etapa(est, "guardanapo")
-    dados = store.pesquisa(); checar_sem_futuro(est, dados)
+    dados, (ref, dref) = dados_de(est); checar_sem_futuro(est, dados)
     evs = eventos(est, dados); hs = est.HOLD * H
     brutos = {s: dados[s].index[est.sinais(dados[s]).fillna(False).to_numpy(bool)] for s in dados}
-    op = lambda s, t, a=None: operar(dados[a or s], t + H, est.HOLD, est.STOP, store.custo_lado(a or s))
+    op = lambda s, t, a=None: operar(dref if a else dados[s], t + H, est.HOLD, est.STOP, store.custo_lado(a or s))
     real = [(t, s, op(s, t)) for t, s in evs]
     real = [x for x in real if x[2] is not None]
     def par(nome, desl, a=None):
@@ -21,7 +21,7 @@ def rodar(id_):
             if x is not None: R.append(v); F.append(x)
         return nome, np.mean(R) if R else np.nan, np.mean(F) if F else np.nan, len(R)
     # o gemeo anterior precisa TERMINAR antes da queda que dispara o sinal, senao carrega a queda e perde de proposito
-    pares = [par("gemeo antes", -(hs + 48 * H)), par("gemeo 24h depois", 24 * H), par("comprar BTC", 0 * H, "BTCUSDT")]
+    pares = [par("gemeo antes", -(hs + 48 * H)), par("gemeo 24h depois", 24 * H), par("comprar BTC", 0 * H, ref)]
     v = pd.Series([x[2] for x in real], index=[x[0].floor("D") for x in real])
     dias = v.groupby(level=0).mean()  # 15 moedas caindo no mesmo dia = 1 evento
     t_stat = dias.mean() / dias.std() * len(dias) ** .5

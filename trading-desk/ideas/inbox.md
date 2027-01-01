@@ -33,3 +33,16 @@ Escrito antes de qualquer resultado. Exceção autorizada pelo dono: é parente 
 - **Nota do líder** (causa/tempo/histórico/espaço), registrada antes da do red team: 2/3/2/3 = 10.
 - **Red team:** 2/3/1/3 = 9 (só 3 ou 4 ciclos independentes). Vale 9: segue.
 - **Destino:** cemitério. Passou em lucro e Sharpe; falhou na queda máxima (43,5% contra limite de 41,6%). Período oculto não aberto.
+
+## Fila: vencimento de contratos (pedido do dono em 2027-01-01)
+Prioridade do turno desta noite. Calendário público da Deribit (sextas, 08:00 UTC). Cartão e regra serão escritos no turno, antes de qualquer resultado.
+
+## 2027-01-01: dolar_madrugada (trilha 1, mercado: reais)
+Escrito antes de qualquer resultado.
+- **Comportamento:** o USDT em reais cai fora do pregão e volta quando o dólar da B3 abre.
+- **Quem age e por quê:** de noite há poucos compradores; às 9h arbitradores compram o dólar mais barato.
+- **Gatilho:** às 8h (Brasília) de dia útil, USDT/BRL pelo menos 0,5% abaixo do preço das 18h do último dia útil. Compra às 8h, vende às 12h, stop de 3%.
+- **Fonte:** velas de 1h da Binance. Custo de ida e volta: 0,32% com slippage triplicado.
+- **Prova de que está errada:** a queda da madrugada era notícia de verdade (real se valorizando no mundo) e o preço não volta.
+- **Nota do líder** (causa/tempo/histórico/espaço), antes da do red team: 2/3/3/1 = 9.
+- **Red team:** 1/3/2/1 = 7. **Destino:** cemitério, na nota. Nunca testada com dados de retorno.

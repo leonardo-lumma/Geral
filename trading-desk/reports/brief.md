@@ -18,3 +18,9 @@
 | Mesma exposição média, sem regra (informativo) | +367% | +22,3% | 0,92 | 43,4% |
 
 Limite de queda: 41,6%. A proteção veio de ficar menos investido (36% em média), não da regra. Período oculto fechado. Total: 7 ideias, 7 no cemitério.
+
+## Pedido do dono: "ganhar pouco, mas todo dia"
+- **Dólar da madrugada** (USDT/BRL): nota 7/12, enterrada. Só 69 sinais em 4 anos e meio. Total: 8 ideias, 8 no cemitério.
+- **Distorção do bitcoin em reais** (BTC/BRL x BTC/USDT x USDT/BRL), 1 minuto de livro ao vivo: melhor caso +0,026%, contra cerca de 0,30% de taxas. Inviável.
+- **Demonstração, não é candidata** (`lab/ganha_todo_dia.py`): comprar BTC e só vender com 0,3% de lucro, fev/2021 a jun/2025. 228 vendas, todas no lucro; mesmo assim lucro em só 49 de 1.611 dias, 846 dias preso e queda de 77%.
+- **Fila do próximo turno:** vencimento de contratos.

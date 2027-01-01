@@ -43,6 +43,12 @@ def exigir_etapa(est, etapa):
     if not passou_antes(est, etapa): raise SystemExit(f"Recusado: {est.ID} precisa passar antes em '{etapa}'.")
 
 
+def dados_de(est):
+    """(dados onde o sinal e procurado, dados da comparacao 'comprar bitcoin')."""
+    if getattr(est, "MERCADO", "") == "reais": return store.pesquisa(["USDTBRL"]), ("BTCBRL", store.pesquisa(["BTCBRL"])["BTCBRL"])
+    d = store.pesquisa(); return d, ("BTCUSDT", d["BTCUSDT"])
+
+
 def t_minimo():
     """Quanto mais ideias testadas, maior a exigencia (Bonferroni, 5%). Nunca abaixo de 2."""
     from statistics import NormalDist

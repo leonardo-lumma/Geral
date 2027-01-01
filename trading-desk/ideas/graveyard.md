@@ -43,3 +43,9 @@ Nada daqui volta com outro nome. Leia antes de propor qualquer coisa.
 - Gatilho: {'momento_dias': 84, 'vol_dias': 30, 'vol_alvo': 0.4}
 - Morreu em: 2027-01-01, etapa **backtest_pesquisa**
 - Evidencia: queda maior que metade da do bitcoin. Periodo 2017-11-10 a 2025-06-30 | ESTRATEGIA: lucro +650.4% (+30.2% a.a.), Sharpe 1.04, queda maxima 43.5%; 402 ordens, custo somado 15.0%, exposicao media 36% | SEGURAR BTC: lucro +1411.2% (+42.7% a.a.), Sharpe 0.86, queda maxima 83.2% | info, segurar BTC+ETH meio a meio: lucro +1045.1% (+37.6% a.a.), Sharpe 0.81, queda maxima 88.7% | info, 1 dia de atraso: lucro +824.3% (+33.8% a.a.), Sharpe 1.11, queda maxima 45.5% | info, mesma exposicao media sem regra: lucro +366.5% (+22.3% a.a.), Sharpe 0.92, queda maxima 43.4% | aviso: passaria da queda de 5% que cria o STOP.flag no muro de risco atual | info, 2017: estrategia +35%, BTC +93% | info, 2018: estrategia -14%, BTC -73% | info, 2019: estrategia +73%, BTC +94% | info, 2020: estrategia +58%, BTC +302% | info, 2021: estrategia +56%, BTC +60% | info, 2022: estrategia -24%, BTC -64% | info, 2023: estrategia +30%, BTC +156% | info, 2024: estrategia +56%, BTC +121% | info, 2025: estrategia -1%, BTC +15%
+
+## dolar_madrugada
+- Comportamento: dolar_fora_do_pregao. De noite quase ninguem negocia dolar contra real e o USDT pode cair demais. As 9h o dolar da B3 abre e arbitradores compram o barato ate os precos baterem.
+- Gatilho: {'queda': 0.005, 'hold_h': 4, 'stop': 0.03}
+- Morreu em: 2027-01-01, etapa **nota**
+- Evidencia: lider 9, red team 7, vale 7/12. A arbitragem iguala ao dolar das 9h, nao ao das 18h; a queda pode ser noticia real. So 69 sinais em 4 anos e meio (minimo 120 operacoes). Nunca testada com dados.

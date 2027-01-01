@@ -6,6 +6,6 @@
   "historico_fim": "2027-01-01",
   "n_moedas": 20,
   "taxa_por_lado": 0.001,
-  "slippage_normal": {"BTCUSDT": 0.0002, "ETHUSDT": 0.0002, "default": 0.0005},
+  "slippage_normal": {"BTCUSDT": 0.0002, "ETHUSDT": 0.0002, "USDTBRL": 0.0002, "BTCBRL": 0.0002, "default": 0.0005},
   "multiplicador_slippage": 3
 }

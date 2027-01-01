@@ -17,10 +17,10 @@ def _ler(pasta, nome):
     return pd.read_pickle(p) if p.exists() else None
 
 
-def pesquisa():
+def pesquisa(moedas=None):
     """{moeda: DataFrame 1h} so com os primeiros 75%."""
     out = {}
-    for s in universo():
+    for s in moedas or universo():
         df = _ler("research", s)
         if df is not None and len(df):
             assert df.index.max() < CORTE, "dado oculto vazou para a pesquisa"

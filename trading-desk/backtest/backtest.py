@@ -110,7 +110,9 @@ def final(est):
 
 
 if __name__ == "__main__":
-    est = carregar(sys.argv[1]); exigir_regra_travada(est); fin = "--final" in sys.argv
+    est = carregar(sys.argv[1]); exigir_regra_travada(est)
+    if getattr(est, "MERCADO", ""): raise SystemExit("Recusado: o backtest ainda nao sabe simular o mercado em reais.")
+    fin = "--final" in sys.argv
     etapa = "backtest_final" if fin else "backtest_pesquisa"
     falhas, txt = (final if fin else pesquisa)(est)
     registrar(est, etapa, not falhas, txt)

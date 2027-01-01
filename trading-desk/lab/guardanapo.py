@@ -5,7 +5,7 @@ from comum import *
 def rodar(id_):
     est = carregar(id_); exigir_regra_travada(est)
     exigir_etapa(est, "nota")
-    dados = store.pesquisa(); checar_sem_futuro(est, dados)
+    dados, _ = dados_de(est); checar_sem_futuro(est, dados)
     todos = eventos(est, dados)
     # moedas caem juntas: eventos dentro da mesma janela contam como UM so
     ult, livre = [], None
