@@ -31,3 +31,9 @@ Nada daqui volta com outro nome. Leia antes de propor qualquer coisa.
 - Gatilho: {'queda_1h': 0.04, 'hold_h': 24, 'stop': 0.08}
 - Morreu em: 2027-01-01, etapa **gemeos**
 - Evidencia: ja com custos: real +0.44% por operacao (n=1530), +0.05% por dia independente (n=331, t=0.1, minimo 2); gemeo antes: real +0.25% x falso -0.79% (n=1351); gemeo 24h depois: real +2.15% x falso -0.32% (n=1126); comprar BTC: real +0.44% x falso -0.12% (n=1530)
+
+## rompimento_28d
+- Comportamento: tendencia. Acima da maxima de 28 dias ficam os stops de quem esta vendido, que viram compra a mercado; fundos que seguem tendencia compram aos poucos, por regra, nos dias seguintes.
+- Gatilho: {'janela_h': 672, 'hold_h': 72, 'stop': 0.08}
+- Morreu em: 2027-01-01, etapa **guardanapo**
+- Evidencia: 9/20 subiram; mediana liquida -1.01% contra -3.23% em 20 momentos comuns; 1110 eventos no total

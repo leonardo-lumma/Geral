@@ -1,0 +1,1 @@
+2027-01-01 20:49 cd /home/user/Geral/trading-desk && python3 lab/nota.py rompimento_28d 10 10 "Fundos de tendencia compram aos poucos; os stops, porem, disparam antes da nossa entrada." && python3 lab/guardanapo.py rompimento_28d; tail -3 reports/trials.csv; tail -8 ideas/graveyard.md; git status --short
