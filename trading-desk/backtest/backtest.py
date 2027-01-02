@@ -77,7 +77,7 @@ def pesquisa(est):
         exigir_etapa(est, "nota"); return carteira.pesquisa(est)
     if getattr(est, "TIPO", "") == "posicoes": exigir_etapa(est, "nota"); return posicoes.pesquisa(est)
     exigir_etapa(est, "gemeos")
-    dados = store.pesquisa(); ini = pd.Timestamp(store.CFG["historico_inicio"], tz="UTC")
+    dados, _ = dados_de(est); ini = pd.Timestamp(store.CFG["historico_inicio"], tz="UTC")
     cortes = pd.date_range(ini, store.CORTE, periods=4).floor("h")
     partes = [medir(*simular(est, dados, a, b)[:3]) for a, b in zip(cortes, cortes[1:])]
     tot = medir(*simular(est, dados, ini, store.CORTE)[:3])
@@ -97,6 +97,7 @@ def final(est):
     with ABERTO.open("a") as f: f.write(("utc,id,hash\n" if novo else "") + f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M},{est.ID},{est.HASH}\n")
     dados = store.completo_exame_final("EXAME-FINAL"); fim = max(d.index[-1] for d in dados.values()) + H
     if getattr(est, "TIPO", "") == "carteira": return carteira.final(est, dados)
+    dados = {s: dados[s] for s in getattr(est, "MOEDAS", dados)}
     ini = pd.Timestamp(store.CFG["historico_inicio"], tz="UTC")
     o = medir(*simular(est, dados, store.CORTE, fim)[:3]); a = medir(*simular(est, dados, store.CORTE, fim, atraso=1)[:3])
     n_pesq = len(simular(est, dados, ini, store.CORTE)[0]); falhas = []

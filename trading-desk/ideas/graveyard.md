@@ -55,3 +55,9 @@ Nada daqui volta com outro nome. Leia antes de propor qualquer coisa.
 - Gatilho: {'ema_curta': 8, 'ema_longa': 21, 'sma_48h': 50}
 - Morreu em: 2027-01-01, etapa **nota**
 - Evidencia: lider 10, red team 8, vale 8/12. Melhor de 41 (selecao); poucos ciclos independentes; parente das ideias de tendencia enterradas. Reproducao do teste publicado: +113% contra +126,5%, 335 operacoes contra 328. Nunca testada com dados.
+
+## vencimento_sexta
+- Comportamento: vencimento_opcoes. Quem vendeu opcoes de venda precisa vender bitcoin para se proteger enquanto o preco cai. No vencimento essa protecao e desmontada por obrigacao, e a pressao de venda some.
+- Gatilho: {'queda': 0.0, 'hold_h': 24, 'stop': 0.05}
+- Morreu em: 2027-01-02, etapa **nota**
+- Evidencia: lider 9, red team 7, vale 7/12. Nada mede se ha mesmo pressao de protecao, e o acerto usa a media das 07:30 as 08:00, entao ela pode acabar antes da entrada. Qualquer queda minima dispara; o efeito pode nao pagar 0,32% de custo. Nunca testada com dados.

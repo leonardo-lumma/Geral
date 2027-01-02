@@ -54,3 +54,14 @@ Pedido do dono: testar a melhor das 41 estratégias gratuitas de um teste public
 - **Suspeitas antes do resultado:** foi a melhor de 41 (pode ser sorte); o teste publicado só cobre uma alta (jun/2023 a mai/2025) e usa moedas que já se sabia que tinham dado certo; o autor escreve no código que ela "não funciona tão bem".
 - **Nota do líder**, antes da do red team: 2/3/2/3 = 10.
 - **Red team:** 2/3/1/2 = 8. **Destino:** cemitério, na nota. Testada mesmo assim como diagnóstico, a pedido do dono: falharia nos três critérios (detalhes em `reports/brief.md`).
+
+## 2027-01-02: vencimento_sexta (trilha 1, família: vencimento de opções)
+Escrito antes de qualquer resultado. Pedido do dono.
+- **Comportamento:** depois de uma véspera de queda, BTC e ETH se recuperam quando as opções da Deribit vencem.
+- **Quem é obrigado e por quê:** quem vendeu opções de venda se protege vendendo a moeda; no vencimento a proteção é desmontada.
+- **Gatilho:** sexta-feira, 08:00 UTC (5h de Brasília), com o preço abaixo do de 24h antes. Compra na vela seguinte, segura 24h, stop de 5%.
+- **Fonte:** calendário público da Deribit (toda sexta, 08:00 UTC); velas de 1h da Binance.
+- **Prova de que está errada:** comprar na quinta ou no sábado, depois de queda igual, rende o mesmo.
+- **Ausente:** não temos o volume de opções de cada vencimento, então todas as sextas contam igual.
+- **Nota do líder** (causa/tempo/histórico/espaço), antes da do red team: 2/3/2/2 = 9.
+- **Red team:** 1/3/2/1 = 7. **Destino:** cemitério, na nota. Nunca testada com dados de retorno.

@@ -48,7 +48,7 @@ def exigir_etapa(est, etapa):
 def dados_de(est):
     """(dados onde o sinal e procurado, dados da comparacao 'comprar bitcoin')."""
     if getattr(est, "MERCADO", "") == "reais": return store.pesquisa(["USDTBRL"]), ("BTCBRL", store.pesquisa(["BTCBRL"])["BTCBRL"])
-    d = store.pesquisa(); return d, ("BTCUSDT", d["BTCUSDT"])
+    d = store.pesquisa(); return {s: d[s] for s in getattr(est, "MOEDAS", d)}, ("BTCUSDT", d["BTCUSDT"])
 
 
 def t_minimo():
